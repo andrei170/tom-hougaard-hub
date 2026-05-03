@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Tom · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Tom Hougaard by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Tom">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @the.real.trader.tom by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Tom · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Tom Hougaard</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> · Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
+├── @the.real.trader.tom IG (47K) ─────────────────────┐
+├── YouTube live-stream viewers (twice-daily EU + US) ─┤
+├── Free Telegram day-trading channel (15K+) ──────────┤
+├── Free Telegram swing-trading channel ───────────────┤
+├── Best Loser Wins readers (10 languages, Amazon) ────┤
+├── Podcast back-catalog (AlphaMind / TwT / Friendly) ─┤
+└── Cold ads (Phase 4) - YouTube + Meta retargeting ───┘
+                              ↓
+                    LINKTREE / BIO ROUTER
+                              ↓
+              ┌──── TRADER'S MINDSET SCORECARD ────────┐
+              │     (ScoreApp / Typeform · 8q · 4 min) │
+              │     Captures email + segments         │
+              └────────────────────┬───────────────────┘
+                                   ↓
+                          ┌────────┴────────┐
+                          ↓                 ↓
+                  Score 71-100         Score 0-70
+                  (1:1-ready)          (Cohort / Foundations pool)
+                          ↓                 ↓
+                  1:1 MENTORING APPLY  8-TOUCH SEGMENTED NURTURE
+                  (existing path,      (Welcome flow, 10 days)
+                  email-gated)                  ↓
+                                    TRADER'S MENTORSHIP COHORT
+                                    ($5K-$8K, 12 weeks, application)
+                                              ↓
+                                   COHORT GRADUATE NURTURE
+                                   (Implementation accountability)
+                                              ↓
+                                   QUALIFIED 1:1 APPLICANT
+                                   (6-12 months downstream)
+                                              ↓
+                                          1:1 MENTORING
+                                   (existing high-ticket layer)
+
+PARALLEL TRACK
+Free Telegram members → pinned scorecard link → tracked email list
+                        → cohort waitlist routing on Best Loser Wins back-cover
+                        → next print run carries a QR to the scorecard
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trader's Mentorship Cohort landing page</td>
+<td>1</td>
+<td>AG1</td>
+<td>Webflow / custom HTML</td>
+</tr>
+<tr>
+<td>Hero VSL asset</td>
+<td>1</td>
+<td>AG1 + Tom</td>
+<td>Wistia + Riverside</td>
+</tr>
+<tr>
+<td>Stripe + payment + email auto-trigger</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + Kit / Kajabi</td>
+</tr>
+<tr>
+<td>Best Loser Wins back-cover QR</td>
+<td>1</td>
+<td>AG1 + publisher</td>
+<td>Print update for next run</td>
+</tr>
+<tr>
+<td>Pixel + GA4 + retargeting tags</td>
+<td>1</td>
+<td>AG1</td>
+<td>Meta Pixel + GA4 + GTM</td>
+</tr>
+<tr>
+<td>Trader's Mindset Scorecard quiz</td>
+<td>2</td>
+<td>AG1</td>
+<td>ScoreApp or Typeform</td>
+</tr>
+<tr>
+<td>8-touch nurture sequence</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit (or Kajabi)</td>
+</tr>
+<tr>
+<td>Bio link router</td>
+<td>2</td>
+<td>AG1</td>
+<td>Linktree (Pro) or Beacons</td>
+</tr>
+<tr>
+<td>10-day welcome flow</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Photoshoot + B-roll</td>
+<td>3</td>
+<td>AG1 + photographer</td>
+<td>Local studio + on-site</td>
+</tr>
+<tr>
+<td>Hook bank + content calendar</td>
+<td>3</td>
+<td>AG1 + Tom</td>
+<td>Notion + Frame.io</td>
+</tr>
+<tr>
+<td>Podcast catalog - Best Loser Wins Director's Cut</td>
+<td>3</td>
+<td>AG1 + Tom</td>
+<td>Riverside + Final Cut Pro</td>
+</tr>
+<tr>
+<td>YouTube + Meta ads</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager + Google Ads</td>
+</tr>
+<tr>
+<td>Retargeting campaigns</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta + Google + GTM</td>
+</tr>
+<tr>
+<td>Lookalike audiences</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta CAPI + audience builder</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended, swappable)</h2>
+<ul>
+<li><strong>CMS / Cohort host:</strong> Kajabi (preferred - all-in-one) or Teachable</li>
+<li><strong>Landing pages:</strong> Webflow (control) or Kajabi (speed)</li>
+<li><strong>Email:</strong> Kit / ConvertKit (preferred for trader audiences) or Kajabi-native</li>
+<li><strong>Quiz / Scorecard:</strong> ScoreApp (preferred for scoring + segmentation) or Typeform</li>
+<li><strong>Payment:</strong> Stripe (cohort) + Whop (cohort community + recurring layer if added later)</li>
+<li><strong>Video host:</strong> Wistia (cohort + landing VSL) + YouTube (live + long-form) + Loom (1:1 personal video reviews)</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel + Microsoft Clarity (heatmaps)</li>
+<li><strong>CRM:</strong> GHL (preferred) or Kajabi-native</li>
+<li><strong>Community / Cohort:</strong> Whop (preferred for trading - native paid-membership rails) or Skool</li>
+<li><strong>Scheduling:</strong> Calendly (default) or Cal.com</li>
+<li><strong>Project / build:</strong> Notion (handover-friendly) + Linear (engineering)</li>
+</ul>
+<h2>Integration Points</h2>
+<ol>
+<li>Scorecard -&gt; Email · ScoreApp triggers Kit on quiz completion with score tag</li>
+<li>Email -&gt; Cohort · Kit triggers Kajabi enrolment on application + payment webhook</li>
+<li>Cohort -&gt; 1:1 application · Cohort graduates routed to 1:1 mentoring inbox (gated as today) on completion of week 12</li>
+<li>Best Loser Wins QR -&gt; scorecard · printed back-cover routes physical book readers in</li>
+<li>All events -&gt; GA4 + Meta Pixel via GTM · captures full funnel attribution</li>
+<li>CRM -&gt; Email · GHL syncs with Kit so 1:1 conversations land in the same record</li>
+</ol>
+<h2>Owner Map</h2>
+<ul>
+<li><strong>Tom:</strong> filming (hero VSL + photoshoot day), live trade-along sessions during cohort weeks, weekly cohort Q&amp;A, podcast catalog voiceovers, top-line decisions on copy + brand</li>
+<li><strong>AG1 (Andrei):</strong> everything else - landing page build, email writing, automation setup, content production cycles, ads management, weekly reporting</li>
+</ul>
+<h2>Failure Modes + Mitigations</h2>
+<ul>
+<li><strong>VSL filming delays</strong> -&gt; use existing Day Trading Psychology Talk London footage as Phase 1 placeholder; replace with custom hero VSL by end of Phase 1</li>
+<li><strong>Best Loser Wins back-cover QR delay</strong> (publisher cycle) -&gt; run digital QR campaign first via paid + organic; physical update follows next print run</li>
+<li><strong>Cohort cap conflict with 1:1 inbox</strong> -&gt; cohort capped at 25-40 to preserve live-session quality; 1:1 stays email-gated and is fed by cohort graduates 6-12 months downstream</li>
+<li><strong>Scorecard over-segmentation</strong> -&gt; start with 3 tiers (book / cohort / 1:1); expand to 5 only after 1,000 quiz completions confirms volume by tier</li>
+<li><strong>Anti-scam posture</strong> -&gt; cohort copy must reinforce Tom's anti-scam brand at every surface. No "secret system" framing, no signal-room language, no copy-trading. Application-only, capped, premium-priced.</li>
+</ul>
+<h2>KPIs (90-day)</h2>
+<ul>
+<li>Phase 1 · Trader's Mentorship Cohort landing live · 25+ applicants in first 30 days</li>
+<li>Phase 2 · 1,000+ scorecard completions · 8-12% IG/Telegram-to-email conversion</li>
+<li>Phase 3 · 40+ short-form posts shipped · 2 long-form podcast episodes published</li>
+<li>Phase 4 · YouTube + Meta CPL under £35 · ROAS 3x by week 12</li>
+<li>Year-1 floor target · $410K-$1.04M incremental on top of existing book + 1:1 trickle revenue</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-03 &middot; Built for @the.real.trader.tom</div>
+  </footer>
+</article>
+
+</body>
+</html>
